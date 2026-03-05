@@ -1,0 +1,28 @@
+# Setup the Raspberry Pi
+Refer to the _Getting Started_ guide by Raspberry Pi for the installation of the operating system.  
+Recomendations:
+1. Use the Imager, https://www.raspberrypi.com/documentation/computers/getting-started.html#raspberry-pi-imager
+2. Set the network to one can can be used both during the assembly and in the field
+3. If multiple devices will be created, each one should have a different name
+
+# VSCode
+Visual Studio Code, https://code.visualstudio.com, will be used to control the Pi from a computer since it works on Windows, Linux, and MAC.
+## Configuring the SSH connection
+1. Open VS Code and, on the left toolbar, open the _Extensions_ tool
+
+<img width="477" height="308" alt="image" src="https://github.com/user-attachments/assets/6da2f507-a41d-4316-838d-4d69b593c42a" />
+
+2. Search _remote_ and install _Remote - SSH_ by Microsoft
+
+<img width="408" height="556" alt="image" src="https://github.com/user-attachments/assets/a8ec2ef2-826f-4ab0-83f6-091d7842ff60" />
+
+3. The _Remote Explorer_ tool should now appear.  Open it and click on the **+** next to _SSH_ to create a new connection.
+
+<img width="468" height="369" alt="image" src="https://github.com/user-attachments/assets/5b53aad1-ac7e-491a-9816-d51304a45d93" />
+
+4. In the pop-up at the top of the page, enter \<user>@\<device>.local where <user> is the name of the user given during the Pi setup, and <device> the name of the Pi
+
+5. The device will be added underneath the _SSH_.  The connection can be opened by pressing either button.  When prompted, set the device as Linux, and enter the password for the user.
+
+6. When the connection is established, open the _Explorer_ in the left toolbar and set the folder as _/home/\<user>_
+
