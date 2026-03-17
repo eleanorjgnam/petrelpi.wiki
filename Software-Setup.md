@@ -49,3 +49,8 @@ Visual Studio Code, https://code.visualstudio.com, will be used to control the P
 ``bash shutdown_button_config.sh``
 
 4) make sure everything is configured properly by executing `sudo reboot`
+
+# Creating the Virtual Environment
+1) in a new terminal, ``cd petrelpi/install``
+2) set the script as executable ``chmod +x venv_config.sh``
+3) execute the script `bash venv_config.sh`
