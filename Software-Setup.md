@@ -29,3 +29,21 @@ Visual Studio Code, https://code.visualstudio.com, will be used to control the P
 # Downloading the Code
 1) Open a new terminal by selecting _Terminal\>New Terminal_ in the top bar
 2) Use `git clone https://github.com/eleanorjgnam/petrelpi.git` to import the code
+
+# Setting up the Real Time Clock (RTC), the USB, and the Shutdown Button
+1) in the same terminal, ``cd petrelpi/install``
+2) set the scripts as executable
+
+``chmod +x RTC_setup.sh``
+
+``chmod +x usb_config.sh``
+
+``chmod +x shutdown_button_config.sh``
+
+3) Execute each script.  Follow the instructions when they appear in the terminal
+
+``bash RTC_setup.sh``
+
+``bash usb_config.sh``
+
+``bash shutdown_button_config.sh``
