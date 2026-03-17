@@ -26,3 +26,6 @@ Visual Studio Code, https://code.visualstudio.com, will be used to control the P
 
 6. When the connection is established, open the _Explorer_ in the left toolbar and set the folder as _/home/\<user>_
 
+# Downloading the Code
+1) Open a new terminal by selecting _Terminal\>New Terminal_ in the top bar
+2) Use `git clone https://github.com/eleanorjgnam/petrelpi.git` to import the code
