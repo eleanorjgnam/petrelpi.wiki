@@ -47,3 +47,5 @@ Visual Studio Code, https://code.visualstudio.com, will be used to control the P
 ``bash usb_config.sh``
 
 ``bash shutdown_button_config.sh``
+
+4) make sure everything is configured properly by executing `sudo reboot`
