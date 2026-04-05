@@ -10,4 +10,5 @@ If starting the scripts via SSH, a screen is required or the program will stop w
 6. Close a screen with `ctrl + A`, `k`, then `y`
 
 ## Running Python Script
-1. 
+1. In a new terminal or in the screen, activate the virtual environment with `source birdcameravenv/bin/activate`
+2. run the python script with `petrelpi/<name>.py` where <name> is the name of the file name
