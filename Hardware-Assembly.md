@@ -22,10 +22,15 @@ Print 1 of each unless otherwise specified
 * drill
 * 3/4 inch hole saw
 * hot glue gun
-* knife
-* cutting board
+* saw (preferred) or cutters
 * #1 Philip screw driver
 * (optional) #0 Philip screw driver
 
 
 # Assembly
+1. use the hole saw and the drill to make a hole in the cover of the round container
+2. use the saw or cutters to remove the bottom part of the plastic tube.  The minimum to remove is ~1.5 cm.
+3. assemble the camera brace and the camera mounts
+4. hot glue the mounts to the cover.
+- make sure to verify what the camera orientation will be if the container has texture that could impact the video.
+- make sure the ribbon cable coming out of the camera goes directly into the hole in the cover
