@@ -1,5 +1,3 @@
-
-
 # BOM:
 
 ## Purchased parts
@@ -17,4 +15,17 @@
 * 1x solid plastic tube
 
 ## 3D printed parts
+Print 1 of each unless otherwise specified
 [3mf models](https://github.com/eleanorjgnam/petrelpi/tree/e0f286003fb2110f9e7fe88ceafd28d124b7a44c/parts)
+
+## Tools
+* drill
+* 3/4 inch hole saw
+* hot glue gun
+* knife
+* cutting board
+* #1 Philip screw driver
+* (optional) #0 Philip screw driver
+
+
+# Assembly
