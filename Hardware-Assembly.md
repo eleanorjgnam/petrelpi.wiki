@@ -29,16 +29,32 @@ Print 1 of each unless otherwise specified
 
 # Assembly
 1. use the hole saw and the drill to make a hole in the cover of the round container
+![20260409_115240](https://github.com/user-attachments/assets/93fff038-7d7a-49b1-8f67-8af6bc7c931f)
+
 2. use the saw or cutters to remove the bottom part of the plastic tube.  The minimum to remove is ~1.5 cm.
+![20260409_115456](https://github.com/user-attachments/assets/2ff73f00-c0ff-4c2b-86a6-d8ea236a15dd)
+
 3. assemble the camera brace and the camera mounts
+![20260409_120234](https://github.com/user-attachments/assets/7f421e75-cd9b-42d9-a340-50b8765c7412)
+
 4. hot glue the mounts to the cover.
 - make sure to verify what the camera orientation will be if the container has texture that could impact the video.
 - make sure the ribbon cable coming out of the camera goes directly into the hole in the cover
+![20260409_121313](https://github.com/user-attachments/assets/e5a99ae1-ebff-4175-a0ad-a95b6206a92c)
+
 5. hot glue the cut end of the tube into the hole of the cover.
+![20260410_174733](https://github.com/user-attachments/assets/5f45372c-8e76-4e14-a845-89bbefb33a5a)
+
 6. attach the ribbon cable to the camera, pass the ribbon cable through the tube, then sit the camera into the brace
+![20260410_175338](https://github.com/user-attachments/assets/8ed4b44c-b39a-4c50-9d8a-75ba0ded0eca)
+
 7. hot glue the sound detection sensor in the sound detector box, then hot glue the box in the cover where it doesn't interfere with the camera
+![20260410_181558](https://github.com/user-attachments/assets/7e742943-e097-4264-8b92-c5fde08bfcdc)
+
 8. hot glue 3 F-F jumper cables to the pins of the sound detector.  Wire them trough the tube  If needed, attach and hot glue a M-F at the other end as an extension
 9. place both push button into the button array.  Connect 4 F-F jumper cables  on one side, then hot glue all in place.  NOTE: the button on the rounded side of the array will be referred as button 1 (Shutdown), while the one with the flat side will be referred as button 2 (Stop script)
+![20260410_182415](https://github.com/user-attachments/assets/862e2d11-ecd4-465e-8904-2f6c868e1f89)
+
 10. place the Raspberry Pi and the RTC on their base.  Hot glue if needed
 11. drill a hole in the bottom of the big box with the hole saw
 12. place the pi and the real time clock in the box
