@@ -49,9 +49,9 @@ Print 1 of each unless otherwise specified
 ![20260410_175338](https://github.com/user-attachments/assets/8ed4b44c-b39a-4c50-9d8a-75ba0ded0eca)
 
 7. hot glue the sound detection sensor in the sound detector box, then hot glue the box in the cover where it doesn't interfere with the camera
+8. hot glue 3 F-F jumper cables to the pins of the sound detector.  Wire them trough the tube  If needed, attach and hot glue a M-F at the other end as an extension
 ![20260410_181558](https://github.com/user-attachments/assets/7e742943-e097-4264-8b92-c5fde08bfcdc)
 
-8. hot glue 3 F-F jumper cables to the pins of the sound detector.  Wire them trough the tube  If needed, attach and hot glue a M-F at the other end as an extension
 9. place both push button into the button array.  Connect 4 F-F jumper cables  on one side, then hot glue all in place.  NOTE: the button on the rounded side of the array will be referred as button 1 (Shutdown), while the one with the flat side will be referred as button 2 (Stop script)
 ![20260410_182415](https://github.com/user-attachments/assets/862e2d11-ecd4-465e-8904-2f6c868e1f89)
 
