@@ -34,3 +34,9 @@ Print 1 of each unless otherwise specified
 4. hot glue the mounts to the cover.
 - make sure to verify what the camera orientation will be if the container has texture that could impact the video.
 - make sure the ribbon cable coming out of the camera goes directly into the hole in the cover
+5. hot glue the cut end of the tube into the hole of the cover.
+6. attach the ribbon cable to the camera, pass the ribbon cable through the tube, then sit the camera into the brace
+7. hot glue the sound detection sensor in the sound detector box, then hot glue the box in the cover where it doesn't interfere with the camera
+8. hot glue 3 F-F jumper cables to the pins of the sound detector.  Wire them trough the tube  If needed, attach and hot glue a M-F at the other end as an extension
+9. place both push button into the button array.  Connect 4 F-F jumper cables  on one side, then hot glue all in place.  NOTE: the button on the rounded side of the array will be referred as button 1, while the one with the flat side will be referred as button 2
+
