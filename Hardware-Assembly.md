@@ -58,6 +58,10 @@ Print 1 of each unless otherwise specified
 10. place the Raspberry Pi and the RTC on their base.  Hot glue if needed
 11. drill a hole in the bottom of the big box with the hole saw
 12. place the pi and the real time clock in the box
+
+## Connecting Wires
+<img width="1687" height="1022" alt="pi-zero-w-gpio-pinout" src="https://github.com/user-attachments/assets/99f3276d-f58c-4c88-8060-51eeb87feb3b" />
+
 13. connect the GND, 5V, SDA, and SCL pins of the RTC to the corresponding pins of the pi using 4 F-F jumper cables.
 14. connect button 1 to GPIO 21 and Ground, and button 2 to GPIO 13 and ground.  Which wire goes to which pin is not important
 15. place the tube through the hole of the box.  Connect the camera ribbon cable, then connect the sound detector to 5V, GND and GPIO 17
