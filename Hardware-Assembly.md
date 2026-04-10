@@ -38,7 +38,7 @@ Print 1 of each unless otherwise specified
 6. attach the ribbon cable to the camera, pass the ribbon cable through the tube, then sit the camera into the brace
 7. hot glue the sound detection sensor in the sound detector box, then hot glue the box in the cover where it doesn't interfere with the camera
 8. hot glue 3 F-F jumper cables to the pins of the sound detector.  Wire them trough the tube  If needed, attach and hot glue a M-F at the other end as an extension
-9. place both push button into the button array.  Connect 4 F-F jumper cables  on one side, then hot glue all in place.  NOTE: the button on the rounded side of the array will be referred as button 1, while the one with the flat side will be referred as button 2
+9. place both push button into the button array.  Connect 4 F-F jumper cables  on one side, then hot glue all in place.  NOTE: the button on the rounded side of the array will be referred as button 1 (Shutdown), while the one with the flat side will be referred as button 2 (Stop script)
 10. place the Raspberry Pi and the RTC on their base.  Hot glue if needed
 11. drill a hole in the bottom of the big box with the hole saw
 12. place the pi and the real time clock in the box
