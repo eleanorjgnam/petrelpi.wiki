@@ -50,6 +50,8 @@ Visual Studio Code, https://code.visualstudio.com, will be used to control the P
 
 4) make sure everything is configured properly by executing `sudo reboot`
 
+NOTE: If multiple USB keys are used, plug them in one by one and run the `bash usb_config.sh` to make sure they are all good.  Only follow the last step for the first one, the others will be copies and therefore do not need changes in the settings
+
 # Creating the Virtual Environment
 1) in a new terminal, ``cd petrelpi/install``
 2) set the script as executable ``chmod +x venv_config.sh``
