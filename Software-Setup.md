@@ -5,6 +5,8 @@ Recomendations:
 2. Set the network to one can can be used both during the assembly and in the field
 3. If multiple devices will be created, each one should have a different name
 
+<i> Eleanor note: It seems necessary to, on the initial setup, plug the pi into a screen, keyboard, and mouse, and make sure it connects to the hotspot network. Then, go into the settings for the hotspot network, and change the settings to it automatically connects with priority 1. It may also be necessary to go into the Pi configuration menu and turn the V2C port and I2C port on. </i>
+
 # VSCode
 Visual Studio Code, https://code.visualstudio.com, will be used to control the Pi from a computer since it works on Windows, Linux, and MAC.
 ## Configuring the SSH connection
