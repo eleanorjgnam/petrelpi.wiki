@@ -2,6 +2,7 @@
 If starting the scripts via SSH, a screen is required or the program will stop when the connection is closed.
 
 ## Using a Screen
+<i>Eleanor note: the package "screen" may need to be installed. Type `sudo apt-get install screen`
 1. In a terminal, `screen`.  The screen page will now show up in the terminal
 2. Start the script
 3. Leave the screen with `ctrl + A`, then `D`
